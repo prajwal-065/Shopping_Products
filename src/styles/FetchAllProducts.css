@@ -1,0 +1,19 @@
+.container{
+    display:grid;
+    gap: 10px;
+    padding: 20px;
+    grid-template-columns: repeat(3,1fr);
+   }
+   .card img{
+    height: 300px;
+    object-fit: contain;
+    padding: 10px;
+   }
+   .cost{
+    font-size: 30px;
+    font-weight: bolder;
+   }
+   .category{
+    color: rgb(91,88,88);
+    font-size: 20px;
+   }
